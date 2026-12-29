@@ -15,8 +15,8 @@ and `android/mesh-core-lib` are library modules, each applying the Kotlin plugin
 
 ## Gate
 
-CI (`.github/workflows/android.yml`, job `build` on `ubuntu-24.04`, not arm) runs, from the
-repository root with JDK 21 and Node 22:
+The `build` job in `.github/workflows/android.yml` runs on x86_64 Ubuntu 24.04. It uses the
+repository root, JDK 21, and the Node.js version pinned in `.node-version`.
 
 ```sh
 npm ci

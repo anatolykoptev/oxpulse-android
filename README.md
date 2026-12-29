@@ -56,7 +56,7 @@ should read it — it is the same warning you would get for anything not from a 
 
 ## Build it yourself
 
-Requires JDK 21, Node 22, and the Android SDK.
+Use JDK 21, the Android SDK, and the Node.js version in [`.node-version`](.node-version).
 
 ```sh
 npm ci
