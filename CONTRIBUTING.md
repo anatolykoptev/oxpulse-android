@@ -7,8 +7,8 @@ are not in this repository; this one is the native shell only.
 
 ## Development
 
-JDK 21, Node 22 and the Android SDK are required. Use an x86_64 host: the SDK's `aapt2` has no
-arm64 Linux build.
+Use JDK 21, the Android SDK, and the Node.js version in [`.node-version`](.node-version).
+Use an x86_64 build host. The SDK provides no `aapt2` binary for ARM64 Linux.
 
 ```sh
 git clone https://github.com/anatolykoptev/oxpulse-android.git   # keep full history
