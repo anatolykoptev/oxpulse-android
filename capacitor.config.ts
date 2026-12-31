@@ -30,7 +30,7 @@ const config: CapacitorConfig = {
     // impossible to test changes against a staging server (issue #11).
     url: process.env.CAP_SERVER_URL ?? (() => { throw new Error('CAP_SERVER_URL is not set — set it to your server URL (e.g. https://staging.oxpulse.chat)') })(),
     cleartext: false,
-    allowNavigation: ['oxpulse.chat', '*.krolik.run'],
+    allowNavigation: ['oxpulse.chat'],
   },
   android: {
     minWebViewVersion: 80,
